@@ -137,7 +137,7 @@ extra_deps['dev'] = [
     'nbsphinx==0.9.1',
     'pandoc==2.4',
     'pypandoc==1.14',
-    'GitPython==3.1.43',
+    'GitPython==3.2.1',
     'moto[s3]>=5.0.1,<6',
     'mock-ssh-server==0.9.1',
     'cryptography==44.0.0',
