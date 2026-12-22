@@ -185,7 +185,7 @@ extra_deps['peft'] = [
 
 extra_deps['sentencepiece'] = [
     'protobuf<5.30',
-    'sentencepiece==0.2.0',
+    'sentencepiece==0.2.1',
 ]
 
 extra_deps['mlperf'] = [
